@@ -1,45 +1,85 @@
 {
- "updated": "2026-12-03T04:59:41Z",
+ "updated": "2026-12-04T05:56:01Z",
  "items": [
   {
    "topic": "Fotovoltaica",
-   "title": "Cinco oferentes interesados en instalar el sistema solar fotovoltaico en el edificio municipal",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Dcmg5S081SE5JX3g3bDU4TUplRVh4RldBdkdCcUROaWNZQzIwMWFlSE81QmdVYmtTVmNfU1Y1dGFuWUo3QWtQZXl4MkdpUQ?oc=5",
-   "source": "Chajarí Digital",
-   "date": "2026-12-02T13:32:02Z",
-   "image": ""
+   "title": "Aragón aprueba tres campus de centros de datos de Amazon con una inversión de 6.867 millones de euros",
+   "link": "https://www.pv-magazine.es/2026/12/03/aragon-aprueba-tres-campus-de-centros-de-datos-de-amazon-con-una-inversion-de-6-867-millones-de-euros/",
+   "source": "pv magazine",
+   "date": "2026-12-03T16:01:03Z",
+   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/12/cfc535f2-d43e-4fbc-9723-40967d69caf2.png"
+  },
+  {
+   "topic": "Fotovoltaica",
+   "title": "Listado de las nuevas M&A energéticas anunciadas en noviembre en España",
+   "link": "https://www.pv-magazine.es/2026/12/03/listado-de-las-nuevas-ma-energeticas-anunciadas-en-noviembre-en-espana/",
+   "source": "pv magazine",
+   "date": "2026-12-03T14:49:00Z",
+   "image": "https://www.pv-magazine.es/wp-content/uploads/2025/08/proyectos-guadalajara-1_ilu0aczy.png"
   },
   {
    "topic": "Electricidad",
-   "title": "Conectores de cable para exteriores hasta 2035: la premiumización y la demanda DIY impulsan el crecimiento - Noticias y Estadísticas",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYmtzQU5jdFJLQ3BNS1VDNkRWam9uRjJRcTlhTExnV3pVakhmckZiR0NnbzJpMzQ2dldnUnZfQVdYY0dPSnVQZURfWUpNR3Zzem14N05WNVhoc0YxbzV2ZV9zQkdwNWhpQnVkcC1QeVNJakRqc0o4dlpQei1zc0pJbmdlWXlsdm4tMmtCRlpQWWR0MkFnSXhBdXZmTEZoY255M1RCS213ZllpSjRHVFQ3YTlVSFN5Z1NFSkY5YUdUZmM?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-02T13:31:04Z",
+   "title": "Más de 6 millones de hogares necesitan mejoras energéticas y solo el 29 % de las reformas aborda la instalación eléctrica",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY3JQV01BM1FPUDV1RjhrMi15ajQ5aEJDbDZJUTBRdFF2MGtMeHlUWVRrcVB2MDhrUW5sZkhDWFZyZmFrVmRYYkJNenN6c3E5bGRwMzZFV3lxU0FyU09JSWRma2YxUVVTTlRJT3Q3dFh1MGotYXpnblVLd3oxNkNPczQzM2VMdXJCcU03b1N2R2VUSWJFQkFWM3ZoSjdURG9IMVp3NnZJSllJWVNYRG9kemtUMjQ2WDg2Y2YtbmtaeldyNl92em1jTW1Wb0pncng5cUN4bnpKQ0pLdGdpX3Zfc05oZWo3bUE?oc=5",
+   "source": "Caloryfrio",
+   "date": "2026-12-03T13:02:06Z",
    "image": ""
   },
   {
    "topic": "Fotovoltaica",
-   "title": "Una cooperativa de Olmedo proyecta una planta fotovoltaica flotante de 3,71 MWp con un BESS de 2,23 MWh",
-   "link": "https://www.pv-magazine.es/2026/12/02/una-cooperativa-de-olmedo-proyecta-una-planta-fotovoltaica-flotante-de-371-mwp-con-un-bess-de-223-mwh/",
+   "title": "Nueva plataforma para predecir precios y optimizar sistemas BESS",
+   "link": "https://www.pv-magazine.es/2026/12/03/nueva-plataforma-para-predecir-precios-y-optimizar-sistemas-bess/",
    "source": "pv magazine",
-   "date": "2026-12-02T11:34:34Z",
-   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/12/88c0dcfb-e934-4b43-8199-7339e81a67ec.png"
+   "date": "2026-12-03T12:48:00Z",
+   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-03-a-las-12.12.23.png"
   },
   {
-   "topic": "Electricidad",
-   "title": "Chauvin Arnoux lanza tres promociones especiales hasta el 31 de diciembre",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmM5ZjlCZ09XWWNNb2oyZ0tpTk1jaW9VMmNoM1hKQ2RhMm5FSnZNbFNUbk40VDVtTllJeEEyNEN2ZFh3dmxHcHdnZ2VGZGRHRkhhUjBKRU5DV2xVbTA0cWYtZ0RTQlU1NDZ0VWx2NG1XVmUwVjlKdFBISUF5c0poeUlQRzFCMWgxMEF1MWtSajNGNDBTM0QyWDJ5ZjVfcXU5cDZsMzhyN09sbW1HZGRkelhjbkpjWkNUb3ZsczhKRWZ3X29UdEo4?oc=5",
-   "source": "Interempresas Media",
-   "date": "2026-12-02T10:50:25Z",
+   "topic": "Climatización",
+   "title": "ConforTech 2026: Las 10 conclusiones del debate entre ingenierías y fabricantes",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYjY5Vk5kcTZDVVZnSnBjbVhiVlJMSmVaRGFlcWpDWG9Ob3NzUG5VNEs4WXB6QXBVc3NXSUxZdlRaZFY2WnhtT1N3Q2hmZ0E5TlNxd1Y1UG9iZEg3VTNHaDh2ZEQ4cUNCUml6SnpIa1hFM05YM3BwYTZ4clJtdFpncWdxM2I1cmN2N0d6SkdXQ2czTFQ2dVBEZ1dCOEJjeFl0d0Fybi1DQm0zVUtVcnVLT1EtOTZlSXdsWEpCQXFLdEZtQjRnSHF3RVFaZmZ3ZnFsdFdWS05rRm5NLXZXWU5ESVRYcWVPWDVVaHd0ODhHc3dlWUEwTU9RWlJkWTZxTnRm0gGAAkFVX3lxTE5iNjlWTmRxNkNVVmdKcGNtWGJWUkxKZVpEYWVxakNYb05vc3NQblU0SzhZcHpBcFVzc1dJTFl2VFpkVjZaeG1PU3dDaGZnQTlOU3F3VjVQb2JkSDdVM0doOHZkRDhxQ0JSaXpKekhrWEUzTlgzcHBhNnhyUm10WmdxZ3EzYjVyY3Y3R3pKR1dDZzNMVDZ1UERnV0I4QmN4WXR3QXJuLUNCbTNVS1VydUtPUS05NmVJd2xYSkJBcUt0Rm1CNGdIcXdFUVpmZndmcWx0V1ZLTmtGbk0tdldZTkRJVFhxZU9YNVVod3Q4OEdzd2VZQTBNT1FaUmRZNnFOdGY?oc=5",
+   "source": "CdeComunicacion.es",
+   "date": "2026-12-03T12:07:33Z",
    "image": ""
   },
   {
    "topic": "Fotovoltaica",
-   "title": "El túnel Trabakua integra 40 kWp solares y un BESS de 107 kWh para gestionar su demanda",
-   "link": "https://www.pv-magazine.es/2026/12/02/el-tunel-trabakua-integra-40-kwp-solares-y-un-bess-de-107-kwh-para-gestionar-su-demanda/",
+   "title": "La primera subasta de capacidad para baterías de Brasil adjudica 2,17 GW con un descuento del 53,58%",
+   "link": "https://www.pv-magazine.es/2026/12/03/la-primera-subasta-de-capacidad-para-baterias-de-brasil-adjudica-217-gw-con-un-descuento-del-5358/",
    "source": "pv magazine",
-   "date": "2026-12-02T10:18:00Z",
-   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/12/imagen-9.png"
+   "date": "2026-12-03T11:31:59Z",
+   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/12/ISA-Energia-BESS-Grid-forming-substacao-de-Registro-Sao-Paulo.jpeg"
+  },
+  {
+   "topic": "Fotovoltaica",
+   "title": "Vamos Solar ve en el autoconsumo colectivo la próxima gran oportunidad de crecimiento del sector solar en España",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQXRrMHhyYl9LU1Z6NkN4LWJZTHdJdEowcHVwWHlUQTdOekFxZVpwOW9hOGhrbWRTOWl4YkIzQ0NDbHJKT0MtV3pGVWhLbC1ERTBPN0pYSVRQT3NoVmJqUGY5V3Y1aHlCMUllOGxhZUVxWlRpeU85czcyeGF6MkNjLURaTXNMS192M2pkYkkycjRrVEpBSDNTNXNJTmFUTWloYkFsNnRySGpUcHBqZUZtRGtTUWdSMHhFV1RSUFVEWDYyckNnZjRXVTAyRVRoU1F5RUMyRkFZRkZLQkVVRXFXWjFwVWQ?oc=5",
+   "source": "IndustriAmbiente",
+   "date": "2026-12-03T10:20:13Z",
+   "image": ""
+  },
+  {
+   "topic": "Fotovoltaica",
+   "title": "3 GW de centros de datos elevarán un 12% los precios mayoristas en España, según Wood Mackenzie",
+   "link": "https://www.pv-magazine.es/2026/12/03/3-gw-de-centros-de-datos-elevaran-un-12-los-precios-mayoristas-en-espana-segun-wood-mackenzie/",
+   "source": "pv magazine",
+   "date": "2026-12-03T09:40:49Z",
+   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/12/photo-1762163516269-3c143e04175c-scaled.avif"
+  },
+  {
+   "topic": "Fotovoltaica",
+   "title": "Exide amplia su planta de reciclaje de baterías en Soria",
+   "link": "https://www.pv-magazine.es/2026/12/03/exide-amplia-su-planta-de-reciclaje-de-baterias-en-soria/",
+   "source": "pv magazine",
+   "date": "2026-12-03T09:22:42Z",
+   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/11/image_309255780536356.png"
+  },
+  {
+   "topic": "Fotovoltaica",
+   "title": "TotalEnergies adquiere Enerparc",
+   "link": "https://www.pv-magazine.es/2026/12/03/totalenergies-adquiere-enerparc/",
+   "source": "pv magazine",
+   "date": "2026-12-03T08:36:39Z",
+   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/10/enerparc_solarpark-1.jpg"
   },
   {
    "topic": "Climatización",
@@ -58,46 +98,6 @@
    "image": ""
   },
   {
-   "topic": "Fotovoltaica",
-   "title": "Avanzan tres proyectos de hidrógeno verde y metanol en Arcos de la Frontera",
-   "link": "https://www.pv-magazine.es/2026/12/02/avanzan-tres-proyectos-de-hidrogeno-verde-y-metanol-en-arcos-de-la-frontera/",
-   "source": "pv magazine",
-   "date": "2026-12-02T09:57:57Z",
-   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/11/Screenshot_2026-11-12-18-44-35-492_com.android.chrome-edit.jpg"
-  },
-  {
-   "topic": "Electricidad",
-   "title": "Las nueve profesiones para las que las empresas de Albacete pueden contratar extranjeros con menos trabas",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVElwX1FzS1BUNndybUFZenUtZUNvNThzTUNmWkpQZGw1TVUwQmlJczZXa1Brd0xlc2ViakwwSEl6NmxyakJ5T1YzcXJBUjMtUUVSaVQteENRUXEtelp6LVRfRnBGNWY3ZjkwWTVINjVLeFgtRk0yeGZheDJBMm5QdVUzNE40dHR4Mm9nOGpBbVpub3VsWFM4a3VBLWdPa0VmOURsd25BVGpQWkkzaVpIRUN3RnpyMkJZQjU4Y2MyalhZM0F6NnZhck5rSUFvZ095c2xSVlREdGgxMWVja1ZPXzJvbDJNSHQ3?oc=5",
-   "source": "El Digital de Albacete",
-   "date": "2026-12-02T09:54:31Z",
-   "image": ""
-  },
-  {
-   "topic": "Fotovoltaica",
-   "title": "España dejó sin integrar 5.414 GWh renovables en 2025, según Arup",
-   "link": "https://www.pv-magazine.es/2026/12/02/espana-dejo-sin-integrar-5-414-gwh-renovables-en-2025-segun-arup/",
-   "source": "pv magazine",
-   "date": "2026-12-02T09:10:00Z",
-   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/11/Image-preview.png"
-  },
-  {
-   "topic": "Fotovoltaica",
-   "title": "Almería licita el mantenimiento de 2,57 MWp de autoconsumo repartidos en 313 instalaciones municipales",
-   "link": "https://www.pv-magazine.es/2026/12/02/almeria-licita-el-mantenimiento-de-257-mwp-de-autoconsumo-repartidos-en-313-instalaciones-municipales/",
-   "source": "pv magazine",
-   "date": "2026-12-02T08:09:30Z",
-   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/05/michael_pointner-solar-8244680_1920.jpg"
-  },
-  {
-   "topic": "Fotovoltaica",
-   "title": "El permiso para construir baterías llega de la mano de la fotovoltaica: 20 de 21 proyectos en noviembre",
-   "link": "https://www.pv-magazine.es/2026/12/02/el-permiso-para-construir-baterias-llega-de-la-mano-de-la-fotovoltaica-20-de-21-proyectos-en-noviembre/",
-   "source": "pv magazine",
-   "date": "2026-12-02T07:41:13Z",
-   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-02-a-las-8.37.31.png"
-  },
-  {
    "topic": "Electricidad",
    "title": "IPUR difunde la guía CEPREVEN sobre seguridad frente al fuego en cubiertas deck con fotovoltaica",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcjhFX3h5U0RLWXlxTkpNeHl4X054SEtVUUsxbFpmOUJZQ09oa3ZPc0ZzTkx1Rk5udXlfQnlGNHNDcFZ3TllQNzFaeHdoLWpRTkxVMnBONlJTOTU1QncyZjVSd0lTYjhucm9VNHBaTG1ucVpXQ2lXODJQWS1hTWIxUzhZNVdWd1lsbkhGUHA0N3h3SFUtV2REbGQ1SmhIUkNiWEhzSUM5T3ZYOEpUUW1BbWxlR184RDAzUUwyQVJ3aXlLMlYyaWd3cU5BNXZtekxCdERCMURR?oc=5",
@@ -106,35 +106,11 @@
    "image": ""
   },
   {
-   "topic": "Electricidad",
-   "title": "Ha entrado en vigor: tu coche dejará de arrancar si lleva más de 2.400 kilómetros contaminando y no lo reparas",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb2lVRElEbHBHb0k5dW1SbUNlNGJmR29fMzloc0FIb3hiZm80THk0RG0teUkwRFJZVVhFRWtIV0xCWkhtRENCX2Jwd0puNlZMSTZraURhQ2ZFOEdrTU5uUnlRT1dTd3F4OFlfd252SnowVERqdG5ickVUWjBFOTdjcUg2NlhjV3FlVXJRRXBvZUhJNXdObmFxRmxfLVdEb1FUS0FoM1NmUWFZTnl5Z25zWlpRTWZXRmVEcmFLd3duVWtzNlRITUpLcE5CWGdFNkNUeVUtcEgxQ25zVEJlbHfSAd4BQVVfeXFMUG9pVURJRGxwR29JOXVtUm1DZTRiZkdvXzM5aHNBSG94YmZvNEx5NERtLXlJMERSWVVYRUVrSFdMQlpIbURDQl9icHdKbjZWTEk2a2lEYUNmRThHa01OblJ5UU9XU3dxeDhZX3dudkp6MFREanRuYnJFVFowRTk3Y3FINjZYY1dxZVVyUUVwb2VISTV3Tm5hcUZsXy1XRG9RVEtBaDNTZlFhWU55eWduc1paUU1mV0ZlRHJhS3d3blVrczZUSE1KS3BOQlhnRTZDVHlVLXBIMUNuc1RCZWx3?oc=5",
-   "source": "El Español",
-   "date": "2026-12-01T19:39:25Z",
-   "image": ""
-  },
-  {
-   "topic": "Fotovoltaica",
-   "title": "El Gobierno aprueba dos reales decretos para actualizar autoconsumo y comunidades energéticas",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRE0zdW1uUldQdDd5OXJkVkk0a1V1NENCaGtDUExEQl85OEt2QXF1SVlNdnEyMmg1ZWxGWEZIRVJqQVk2dG02ckJmaXBXQmVrdzdkdkNINTBkaXp0N1hZU0hHaDRiUzNjOERwUHNmNFZLbzV4aWt2T1lvMTFGME9EYXpSN0xLakhvVFppZG5nRklQMGUyR0kw?oc=5",
-   "source": "MONCLOA.COM",
-   "date": "2026-12-01T19:18:33Z",
-   "image": ""
-  },
-  {
    "topic": "Climatización",
    "title": "Samsung fortalece la capacitación HVAC con nuevo centro de entrenamiento en Colombia",
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYmcyMXQ0VUl0ZWtHUHhPWFhyRlBhN08zSldZNTJmRG8wMEx6MW9BWW9MckZTOFVFTWNRUnduLWpZTEJQc01XeS01S1BuNFZGQ2pVek5WWmxpekpsbHVnMm9SbTMtYWVBV1R0SldKc2xXQTlLbE9rOGxyWk9BMU5iSk1MdTU2SmVBNFh5Rkd0ejVLakU3NnlzT0pOVWczRjctc2hiVnNoR0FXRWk4UkhLUF8tUmFPajVvMTBfRS1XdzRLQ1FrNWVCdTVULTk1NEdxOUFNRllsRVRTRjU4TkxPcGRZcE1aMldCR0V0TmlRVXVHb1RrN1paRGhDc2owa1VzdlVV?oc=5",
    "source": "ACR Latinoamérica",
    "date": "2026-12-01T14:24:02Z",
-   "image": ""
-  },
-  {
-   "topic": "Climatización",
-   "title": "HYDRO-ton KAIZEN HT-P, aerotermia de alta temperatura para climatización y ACS durante todo el año",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY190UzhTYkdoSW90bklSRDNpWTgxMlptazBNUVZ6QmhOdEJYa09GUF93MXlXMjg3aVM5NTVvLWs4ZDdPUGJCUm9zSUYycF9SRW1XelVUNzMxTEMzMmo5ZERsek16UVdTRlB1THVJOVNldzdOOWJETEpIaXB0bjdXbFhaSWpYemw1WWU0OVRza0NXN210UGdiM2RRMEM1ODg1djRjZWFjX2dpdWxXLW5PeVlMSVllbUVJS1pmSzJBVVFaSU55dldPeHln?oc=5",
-   "source": "Caloryfrio",
-   "date": "2026-12-01T12:16:04Z",
    "image": ""
   },
   {
@@ -163,10 +139,34 @@
   },
   {
    "topic": "Refrigeración",
-   "title": "Cultura premia a las empresas que emplean el asturiano y eonaviego en su actividad",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0ROeVVjeWIwalpNOTlLVHVhNm82RFE2ZFgyQng0OFNCZzl0VjZHZlpmVGU4U1FNMC1UQ2twWkdXVTJNeHBJR1JlT084ZmhsSUpyR1RUak41dUZPcS1VWXE0MjJTLTN4TXpvLUx6SDFHUFZXczJ6VHViMnFlWVlBN1o0a01PVU1tLW1QM3hLYUpCalhSNG9sWDl1NXPSAaIBQVVfeXFMT2hIUTV5dE4yNFRaQjJlalZaRWtUMXd0N3RyUHlPNmxUM1h2R2Q3NS0tZzNOYnRRMVNSbzZTcW5PcGo2dGhZSmpfeUVQcTNHZzAzcW5SX01UTi1lNW1Ic2ZMeFgyNjlQZ3BJZ0FxNEEzdmpRRTdqNmJnZkFfaFJqN3AzOVN5Z3BnUW9OZmFEQTJtU2hEd0NrNGdlVGs0Q19TWGtB?oc=5",
-   "source": "La Nueva España",
-   "date": "2026-11-28T18:28:18Z",
+   "title": "Bosch Home Comfort aborda los retos que plantea el Reglamento F-Gas para el sector de la climatización",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVURKQVVPaFZFc3RLNWVQZWp0U1pxNE5wcTdrTVByQXp0b0tyQ0FENGFGZ2ZWMDBGY0VobDZYT3UycE1LNjltSUxpUkNCWm5LT3NVUW1Kd2NLU3VNcTdFX3RyUzI5cUxXU3pvOHlRZ3dGVWlOenFOSlFZM0JuN1BVZmdTeGUyS19fLUdrVVNZTUVvWXZaakE2eVg1aDdNSVpHZUh0aXRvMHVtWXF3QjdOTHdNdXJkX2tmd2UxV2wwdjhDbDl5SlJGZGhEOWh5QQ?oc=5",
+   "source": "Marrón y Blanco",
+   "date": "2026-12-01T02:05:45Z",
+   "image": ""
+  },
+  {
+   "topic": "Electricidad",
+   "title": "Salvador, electricista: \"La nueva normativa en España va a obligar a cambiar el cuadro eléctrico de las viviendas\"",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzZibkJ4aW1BckxKeUFKTEtEMWppX3VxY0x2S0FKWnZtMHk4Smd3OXJDdEx1ZWVKZjlNcWhYNml3MEhvZDZwdGIzY3oya0Ywc3pxM0xWZEZDSGp5MUFTVkF5MEdoVWRZa0hXQmlrT0RjTUpMemZuOTFUMXdIOTZsbFJOSURNX0VUQVREUVBaWV9DRXc1d0lPaGVkRGRHWThfWVE5OHlOcExEcGxZUWdOalFJYnlFbkRSeXUtM2xkcml1dUthTDhNeEhfVlRQR2tpbFhSSUM0WHJjS2hic2pLcFNzdlNEdGRnMVB30gHwAUFVX3lxTFBGdlJjQ2h3d3dMR3V6enliUVluU2FGS2VUVEZ5ODg1UXZoNGoxMHRXa05QeWtzN0oxYkUyQnZTY3FON3d2MzhxbDNMRm1WMm96X3pQVElhREtFeElYMTI3QXZleFdvbXFvMmtfX2Y5aGdoR1lzWUFheDZwbHNZNTBJc0NTWDhRWTZwYnVnT2xCdkpaZmEwbW9FVzZaZjZYOFBPLUtfWUNEbTR3VEtkVlluU3VjYnNYdXNDd1haWk01djhqQ2ZiN1lFbEYwSGh5Y0JVcnNOMmpfUEtLb2VHNUNhV25nWXQtV3JuQklJVE4zVA?oc=5",
+   "source": "El Español",
+   "date": "2026-11-30T16:09:18Z",
+   "image": ""
+  },
+  {
+   "topic": "Electricidad",
+   "title": "Ser electricista en el siglo XXI: una profesión tecnológica, desafiante y con futuro",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlphRXUtQ1FNNjdialNyOEhCaGtBOVFrdkZtME44LXRybU9XaVU1RkczbFNJMHVWNENqcmo4dy1WaTRHY05UbE9VdEMzRzhab0dtTVdUX3RyRmFTc2MxSGJwdUZkX1VvSnl5N3Y5eHYxalVfc2xlWWNRWWhrdE5pMFBWMG5udURwZVhXQlpNQlRJTFNtWHdRZDQ1TmVNTXJwME4tR0IzUV9zSjk2SVQ5OERBU0xwZmxTVmtlb0pYRnBMdGNCMTFmZnpPa2pXdC12REFYdlpCREM2akQ5NUZIVmlvdnR0bTRXaVhIYm1aazM?oc=5",
+   "source": "Europa Press",
+   "date": "2026-11-30T12:25:00Z",
+   "image": ""
+  },
+  {
+   "topic": "Refrigeración",
+   "title": "Cultura reconoce con el distintivo Alfaya a empresas y entidades comprometidas con el uso del asturiano y el eonaviego",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSmxyN1Fnb2F4OVVRdjM3N2ZyRW9rRUJza2k2dGFJU0kxa2cxeGFMSmY0a25BblRDWS1NODh4MXZESndHd0tPVG5yLWxlcFQ0OXpoRFdvLWVDUjNiYl9SbWZvUDZQUm5CM242TE9XcjhhQVVBUTFvbVF1bXhlVjRyOXNIck9wZy1VMEluakRtT2pHRHdISEN1d0M1dVdTRTZyTUxRZGlHV1BndGd0V0stell2UU5qTmtlc2ZrVkFZMFB5aTdBQmZBNFhWSGNhazVKUlM1WEFob1JHdUxuQ0NSNnpUeWpicGZCOGk0?oc=5",
+   "source": "Europa Press",
+   "date": "2026-11-28T11:51:23Z",
    "image": ""
   },
   {
@@ -187,10 +187,10 @@
   },
   {
    "topic": "Refrigeración",
-   "title": "La Junta destaca el peso de la industria del frío de Lucena (Córdoba), con 4.000 empleos y 700 millones de facturación",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVllBeU4yNkUzcmZmZ3g2aVZ1eGpQR2I2QnFKNUFnTEFkUFhheXNjOWtvMFJhOHNwNm5ENjVJNjBYWm1HN2QzSEFUWHVHT2pPWjdWLVpXVDJHT1h0eUlCSk52WFpPakVyT0VvU25HZ0lVbnJmYXdPU3RweG1QdWt3dHlldXZLTndfNFRQLURXQ05lYXYyOUIzeWwxYmJIYm1NZ2R6Szl3OEV1RC1wWjRWNjlqOFA3aWpDUWkycFdvbnFlN3luMEp6eExiYUstQkg4VURCOGRpVDhabFNXVmdaN1UwZ19kbVJuWG8yS2pBd3RTZ2M?oc=5",
-   "source": "Europa Press",
-   "date": "2026-11-27T17:00:58Z",
+   "title": "AFAR cumple 25 años como referente de una industria del frío que roza los 700 millones de facturación en Lucena",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPblU1VHZsM3RkVjJUeWxfRE5lMDUycDViY0xzdjFUNUhnOU1SdUFFNVJFM0w2czNPOFFnNmo3V0FpZm9LNWVuLWxYT2tnanVnZng1NWpQZ1BUSTliNWV0VmluSFdTUVh3TE44ZC0yWGJDNnNIVU81VmRMZTRDemRuVG91OEZsYWEybnlNWG14bWlMU3l0d3U0YlF2YnE5dmt3dGVxX2J0Q3lnMDVVbC1IRmRRVTVONmNMdG4wMlZ1UXo2ZWh4azNnZkR4cndBQkhrUTN0ME1BU0htcklLZnhta3JCeEjSAeoBQVVfeXFMTmxMY01tSlVIYURyMFd6SzZYd19zZ1VxbEhvRnlWbS1USk1XcFNCVmVqZjB6SWV4WWJ5bmVuejljY0pYS0pTNzRndTVCcUpXSVQ1eGRsa2V4VGZWaV82elhXQzgxSjNfa3RvWWNmbWhtTldYdnp1Z3E3TmlXc2IwX3JuSzMzR3NzY3VmeUhmOEZDWlBiQmc2S1I5ejlRSFpQN0N6cFcwSnNWRTFDWDU1VWV5UmpZT3VINHVUWTZNaEhDU2UtQUw5bUpwZFB5UkFuVHV0ekxTREJDelhTWUsteG1jRGJPZnpUNHhn?oc=5",
+   "source": "Lucena Hoy",
+   "date": "2026-11-27T13:03:00Z",
    "image": ""
   },
   {
@@ -207,6 +207,14 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFZbnhLeGJ4WDJZUW5CTGhNTDd3bGFrSHE1Q0djZmtTekRncS15UktsWXlaRXN0ZnFFWFAyUjRuRWw0Ym52MlktSEpvSE16SERwcU9tV1VBN0dIcGZmaG1WSUs4VEkyM0xudlozbWFZODZuTUhPbkpLUGFaVkFONFR5QjhhVnh0c3hhWVpLdk01ZVNuaDA3R3lTaEFuOFRKSGRMeUFmcWxEeEUxOTBwLXNIZWszdw?oc=5",
    "source": "Interempresas Media",
    "date": "2026-11-27T08:00:00Z",
+   "image": ""
+  },
+  {
+   "topic": "Electricidad",
+   "title": "Las dudas para instalar puntos de recarga de coches eléctricos en casas de Valladolid: «La normativa no aclara casi nada»",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGg2c25WcWNhcmE5WVZzU2JUcTFwS2JOd0VCaUc5TTBvSjBuZmNPalVBUWQzWVBtaDdMWVlJTi15Nzl3YWhCMHp1MWlQa3dXRWp0eVhYQ3d2cDIxdEVVWVRFdm9SUElVMmpmTW8tbUtZODNUcmF4Z1lXeTFwQmV1NGF5dVZlbDFrWTVfNXJ2eHl1dlVYVl92cE1ENUkxUUMxT0lsb0Nia1h4RHhYT0lzN2VjWGJhYjdYOFpV0gHAAUFVX3lxTE8zbG16VXpWZzZHd1RVSzg0NnBrOFJ2NUREVkhidnhXT2h6Z01RU01xa2xqdDlTS2pWb2NlWnk3MVY2MDlZZkk0V0RCcWh4SENFemNDdXVObm9pVEpjZ1VuakFZT3phSl8tVFVES3pUOGR4eVhDYV9qeU5KV3MweThiT2V0czRtanRuTmRwWXdZWlc2ZG5fNlVNLTF0aXdTck5xSC1XYTlzdW8wVnZqcWpUYVdtVXk3ZUw4TWxZMFY0Yw?oc=5",
+   "source": "El Norte de Castilla",
+   "date": "2026-11-27T06:46:57Z",
    "image": ""
   },
   {
@@ -242,14 +250,6 @@
    "image": ""
   },
   {
-   "topic": "Refrigeración",
-   "title": "Chile financiará proyectos de bombas de calor con CO₂ para la industria láctea",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTk9taXpDaEVOa2ZNN05NNXgxbWJncFc1bDV6RFVDUnZhUnZ2NFZTZERtNDhHaURhNWdYZFBZTlVYdjJzdlJsYWxUeEY4cUdyb2VlYncyTS1sM2xGalhyNmVERjA0aEN4ZlNhazBGZXhfVGNDVVE2ZEk1a1dtMzhqOGdoYU9YU3RMY0RvbERIaFBqX3pWWjJtU045NWwwT2RsaUFhcGZNUWU4TDAzVjk2QWRQN0FmQUJkbTRIVk5CTzNkZFJuZjBFNGRoTHROazFaSlQ2TDh1clQ1ZUtWNEQ4T2I5SWVGelY5R3Etb3F4bTNHdw?oc=5",
-   "source": "ACR Latinoamérica",
-   "date": "2026-11-25T14:14:14Z",
-   "image": ""
-  },
-  {
    "topic": "Climatización",
    "title": "Zigoitia saca a licitación un sistema térmico híbrido con biomasa y bombas de calor",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON00yTmljWWV4eDBwVVRweWUzdk05amhFU3MyMk9EblZfejZsbXNXTFhtTFFFZUtielh0WGpLTTNTU3lhZ05pdVVxM2NveGpFMmwzd1FhZFJCNGhCU0hENG1PWVBLbUduRjU3U3JDWnZPenBzQkRacEJXdEc0TFVPeTFPYW0xaHdFSkMyeFk5QXNKSS1xa1RwR3FjcnE3U0E?oc=5",
@@ -259,20 +259,6 @@
   }
  ],
  "ayudas": [
-  {
-   "topic": "Fotovoltaica",
-   "title": "La Junta informa sobre ayudas de la Agencia Andaluza de la Energía para Huelva",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZjEwYjg3VndMUzkzaFh3aV96a1dkT0JoeTVLY1cyWTVtb2xHZHlvT0xLcXBkS0tiNHRHeTJiSnoxcFgtMmlQUTI2cEtUcHdCYUJVVHoyU0pjQ1lueHJfRHpyOGF4WWxIOTJYU0tVaGZBOEJRTDZudmlfRmNoYnltSHZQMVR2ajhuZU9NUXhuUnhsbkhfX3pqQlNMNEs1RmMzam5jeFd4djRvRlZpeDdWdUpENWRKVHN0X1UtaFVQb1R4amNBdTJiVDRQR2tLM3M0ZnhBQ1dR?oc=5",
-   "source": "Europa Press",
-   "date": "2026-11-09T08:00:00Z"
-  },
-  {
-   "topic": "Fotovoltaica",
-   "title": "Cuatro centros tecnológicos de Jaén captan 6,3M€ en ayudas para equipamiento y proyectos de I+D+I",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUY1Nm5XbjltZFpleEoxWEQ4c2VpUDMxNm4tRTFwMFJObmVYNmNOTi1CM1JZanNzdW12aExLUkRSUWdPc1dpQzRiLUdkOTJwa1NnUU5FT1Qyc2NqVjRyaTFJdW5Bb1hRVW1JeW9WUkJZYjRmX0M4Y01YSHk4LXFKbjYtZklfUU5kYk5Mbl80dnFvMmluVUxSOGczcjhydXhhMFpNS05reE5PdDF3akFQSGVsSEl1SF9vZ2laLVBzdF9kWE14MDdyZlZzbw?oc=5",
-   "source": "Junta de Andalucía",
-   "date": "2026-11-09T08:00:00Z"
-  },
   {
    "topic": "Electricidad",
    "title": "Últimos días para solicitar las ayudas del Plan Renove de coches en Andalucía: claves y requisitos",
@@ -288,7 +274,14 @@
    "date": "2026-11-02T08:00:00Z"
   },
   {
-   "topic": "Electricidad",
+   "topic": "Fotovoltaica",
+   "title": "Andalucía agotó en un solo día el dinero para poner placas solares con batería en casa, y la ayuda para aislar la vivienda, que llega hasta el 65 %, sigue abierta",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3g1WE5qeVRaZVp3OXhZWlJSY0NDejZRSmZtTldjOURVdjRLSVNuN0I0QXRMa0JCcWQ2M1ZPTnNIeTNGTUdBMWJNbUNhdk5zMl9WeVVxaWNtdEVBOXZLdi12anpnMDhTckdYLUI1Y0xkY2VZUnA1SkNBRS1JLVNMRjY5RHc5T1NCb1FPTnktMlA4cDQ?oc=5",
+   "source": "ECOticias.com",
+   "date": "2026-11-01T07:00:00Z"
+  },
+  {
+   "topic": "Fotovoltaica",
    "title": "La Junta de Andalucía suspende las ayudas del INEA para viviendas y placas solares",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnBIc2twdU1oOVIyNTdQanA0RjhiZ3RLaWpPR3JMSnZYMTJPODJBTWlZNkZRNmtNc2poTzlNSDhhOGFyWHdJOEhXbHMwd2cwRVUzWWFNZ1BOY0d5MmIydG1OcHhCVTBGQnc2a1NjUWtyVW1GcjlaRFZvVmZLNENpLWVTQmMxT01xTzJyT0NybGpHZGswYjRaNllGMWdpc0NKVVZ0Z1hBMXRZMm1Ldlpoekh6NFpoRmFWeVp4R1FGVXk1UQ?oc=5",
    "source": "Andalucía Informa",
@@ -310,13 +303,20 @@
   },
   {
    "topic": "Fotovoltaica",
-   "title": "El autoconsumo fotovoltaico avanza en España entre ahorros, baterías y ayudas ajustadas",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaTZCdTJCWXNfYWl1eURRQVdZQTQ1MGhIdGlFMzlqY2xkbVhheVZjd29JVVRwU1daUHFwNmNIZjlrRVg3OXI4TVp2eW1nRVRVaTNhZnI3aHY4bjl2YmdabjdLa2hFRnlqMFhFc1hLTlFGZjB0bWUwejg3cXNtTjZ1YnE0STlqRXFDT09odVo5OUtzUy1FcjdJMTZrOG1GU194QkRKM1lnRm5RaE1JZERITnFtdENKamkzcGFESQ?oc=5",
-   "source": "Renovables Verdes",
-   "date": "2026-10-26T07:00:00Z"
+   "title": "Las ayudas solares en Andalucía se agotan en 24 horas y la Junta suspende 5,8 millones",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aamdKOXBwd2lPNlVTNzZ6SmRITm5iOW5hbW5aQUFvZ3pYamRCbklWVS1KU1ZFRGNqcVEzWWpoSXp0UlZBRTlCVnpnam9xME51SDExS1VEcndnRy04RWk2X0pxN0ktRlVWbXNmTFlaMA?oc=5",
+   "source": "Qué.es",
+   "date": "2026-10-23T07:00:00Z"
   },
   {
    "topic": "Fotovoltaica",
+   "title": "La Junta cierra en 24 horas dos líneas de ayudas para instalar energía solar por agotar el presupuesto",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk0xbDE4OWdPYmthWF9BZkR4TUtjWWRoMHo0OGRHN0lONWZWMWU0SUtDc1ZpSG9LWXRjb01zdDBnZU85aElLUHBWS1E4OXdPVXo4QmpqUWdIaU5fTF9XcUQ3dHVkWFZZb3FLWGlMVk1feEJ6QUc4SjVfUV9nelJxZVo2Y3pRX04wSWpmbG5MdDc?oc=5",
+   "source": "Diario de Sevilla",
+   "date": "2026-10-23T07:00:00Z"
+  },
+  {
+   "topic": "Climatización",
    "title": "Nuevas ayudas para reformar viviendas en Málaga: hasta el 65% para cambiar ventanas, mejorar el aislamiento e instalar renovables",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeU8wckYxZmVCdmtoankwRlJBMElaeDduVlE4amtVb1ZWZXZiMFVqd2ZaMC1EYlFwY2FmRkh3bHdQMlF3SGpDeXJMcWNiZXBITVkyaHdxeU8zdk1TLTYtMzM4djJVTWItRFNfZFpwRDhLWDFxWmZjWjJwQXBrZjJOWmMxcW84dXpEa2tXS1V1Zk5LbVpmczZXUk5PdVljN0l5REtXZkdxYWbSAa4BQVVfeXFMTXE5enBncEpLdzc2LVhNVEhqV1dkaTB2MVpEWVJMZjc4SGZXQ1pyTTU2WGVzNUVQSDRHT2xrY2pTeUlzcE5fc1ROaTlQX1hjQ0V3VlN6dU5pUDlxUnktU2FxMDBxT0FHVjhfdEZJcE9PVktjQ05wb3JxNnV2T0ZlRGRBTHZucFYzNjVDSnMwQmRzaHQzZkZhLTlWbUluQjRYTmNQNVA1SnRydmZ0OVJn?oc=5",
    "source": "La Opinión de Málaga",
@@ -337,13 +337,6 @@
    "date": "2026-10-23T07:00:00Z"
   },
   {
-   "topic": "Electricidad",
-   "title": "La Junta cierra en 24 horas dos líneas de ayudas para instalar energía solar por agotar el presupuesto",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk0xbDE4OWdPYmthWF9BZkR4TUtjWWRoMHo0OGRHN0lONWZWMWU0SUtDc1ZpSG9LWXRjb01zdDBnZU85aElLUHBWS1E4OXdPVXo4QmpqUWdIaU5fTF9XcUQ3dHVkWFZZb3FLWGlMVk1feEJ6QUc4SjVfUV9nelJxZVo2Y3pRX04wSWpmbG5MdDc?oc=5",
-   "source": "Diario de Sevilla",
-   "date": "2026-10-23T07:00:00Z"
-  },
-  {
    "topic": "Climatización",
    "title": "Andalucía abre desde hoy nuevas ayudas para las viviendas: cambiar ventanas, instalar toldos y mejorar el aislamiento con hasta un 65% de subvención",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnNkNnh2eHUtbDZBUkZUUlRySEN5c05OV3dhVHVWbUxrcjFxMEl4RXNKWjBsdUw3SWZyLVdYeEo4MDJud2Y2YkszWXdGdy0tTWRlT01vMWlLNXo1aEZEY0xzcW5MNXFqV194WS1iVzFrNmlhZWJQbnZMcFNMVFBIUGlXU3lPcE1lUW0wRU02ZVZ2elp0ZjlfQWtn0gGfAUFVX3lxTE9GdGo0UWpldmZMSHVPTUN2aGg2ODU3Y2tNR3dQQnNZd2ZHU1JUbnI0WWFfY0xVRTdFOGRpdkIxdFBoUTNzbmdWYnFGM290eUZuSWtSS2xIcm5WTGVzYWp2X0p3YzNuS2hCSnoyOFZ3SkNfVko3WDlra1gzbFRjVzJzbVFlTFJmcTczcXNkaGIxcTZlb0l6Y0V1eVFLdVFZWQ?oc=5",
@@ -358,10 +351,24 @@
    "date": "2026-10-22T07:00:00Z"
   },
   {
-   "topic": "Climatización",
+   "topic": "Refrigeración",
    "title": "Andalucía abre el 22 de octubre las subvenciones de eficiencia energética para autónomos y empresas",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjJaT0s4Mk9pT01RbFBBLVF1alp2b1V5ZXJvNFVtbzVNNHpWNTNTNzNid1VwQjdvaUdMc0ozVTdySktlYU80cmctVWlrRDJ0c3lFQklNdTZacFczUWh5RUtBMVhaRHdqODFfeWh3a1pDbTJGay1FS1loNDN2VHh2MVdOUUtLMGtneElEc3otTQ?oc=5",
    "source": "Merca2.es",
+   "date": "2026-10-22T07:00:00Z"
+  },
+  {
+   "topic": "Electricidad",
+   "title": "Andalucía abre las solicitudes de ayudas de hasta el 65% para instalar autoconsumo con baterías",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlpiZ3J3U1RUWTJOckdUREt5ZmUxN1dFclVWdnAyMVhSbm5HQmxLLXhlZlRIZmw3UldURGgwaVRNN1J6UWpCcVFFcnhBRVVwd2dWVUtnNnBlaHJiNEdqZnRRTVZhNkhsME9yQnJvWXcxZ0VKYkVNOEVfSUQ4ZG1ZOWZFR0VBZmhyd3pCdDU5OGppUlR4bERQR1psZEpwZw?oc=5",
+   "source": "Energías Renovables, el periodismo de las energías limpias.",
+   "date": "2026-10-22T07:00:00Z"
+  },
+  {
+   "topic": "Electricidad",
+   "title": "Ayudas para mejorar la eficiencia energética de la vivienda en Andalucía: ¿puedo pedirlas si ya he empezado las obras?",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLURXSVRyY2hZcHJabWZhQlplZW5SVm5pRjdub21fbDhtNGZXT3I3a3R3ckpNc1FaVWIwWjF5bllvV0g2TlRpYnpSc3V1OS1CWXRzVnVWRjA4R080R1ZpeWQyYVhsX0o1VWl3YlA3YmMzQTlfWXR4bDBVZlJ4VXNsRlNDbGdYLUlMeHhrMnlwOFhpR1ZhM0pNb25VbjlkYXpaYmFDUnFlVmhndXljRGxReGNiRzBnVV90MEJKVA?oc=5",
+   "source": "Diario de Sevilla",
    "date": "2026-10-22T07:00:00Z"
   },
   {
