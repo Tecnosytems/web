@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-05T14:20:23Z",
+ "updated": "2026-12-06T14:23:20Z",
  "items": [
+  {
+   "topic": "Electricidad",
+   "title": "Germán, electricista con más de 15 años de experiencia: \"Los 'ya que estás aquí' se cobran: me pidieron favores y no pagaron\"",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGwwaFJULVlxcEhza2hfWHM0bjJCbDMxc29Pd1Z5LWZEV3RuRDZZSHltdFVoUlhjVXRybGgxMXI4dF92bEN4OTF5LWhXUm5oVXdPbUR0QURFTHFJM0RTZ185N3VHT1ktdFdyc2NocmFUR0pTcGZud0NpS2lJb0pmOUV1eklKUlh3aVQzcW41Y0JMNzRiNnVhaGFtVnp4empEQU9VbFNmcnpPUWVsc0RzS0EyYjZveUVQdGZud3NpQjlMR3YxTFBNZlUwTzFCck1BN1cxd19nTdIB1wFBVV95cUxPNGwwaFJULVlxcEhza2hfWHM0bjJCbDMxc29Pd1Z5LWZEV3RuRDZZSHltdFVoUlhjVXRybGgxMXI4dF92bEN4OTF5LWhXUm5oVXdPbUR0QURFTHFJM0RTZ185N3VHT1ktdFdyc2NocmFUR0pTcGZud0NpS2lJb0pmOUV1eklKUlh3aVQzcW41Y0JMNzRiNnVhaGFtVnp4empEQU9VbFNmcnpPUWVsc0RzS0EyYjZveUVQdGZud3NpQjlMR3YxTFBNZlUwTzFCck1BN1cxd19nTQ?oc=5",
+   "source": "El Español",
+   "date": "2026-12-06T10:49:06Z",
+   "image": ""
+  },
+  {
+   "topic": "Fotovoltaica",
+   "title": "La Universidad de Córdoba inaugura una planta solar de 4,4 MWp para impulsar el autoconsumo y la investigación",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yV0JyRHNRWlFyWFJFZ1JJMS1wTkZ5a2kzY1pvSkFsNkI3S1UwUVF1RVMyZ1c5X01aSld0YTJxdmdKdFhZbTRFeEU1LXBLT0tpcWV2RGZBOEROWng3TlI1V0VsRlg2N3BPOWJFbXBHUUVZUQ?oc=5",
+   "source": "Crónica de Andalucía",
+   "date": "2026-12-05T18:00:00Z",
+   "image": ""
+  },
+  {
+   "topic": "Fotovoltaica",
+   "title": "Una cooperativa agroalimentaria proyecta una nueva instalación en un pueblo de Zamora",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQTZheERPM1laSTlOS1dmRXhEbk9wU2lKMHhPVk00cWN2UnBiVlRGbWZfcVZ4ZFlLcjk4VTFTZ19oNmhxX1pfQ0JxYmZrWElYOW9FT0VVMkV1VEhOUHAyRGZGZDJkSUY2empKN0k5aTRtLXNtVjVNclNJcGpoZ0tzNlczQVF5MUllVEMtTE1JcGxUem8zdVFTSkpFUDJxT2g2UUlCN1ZWaEwxOXBqTXc?oc=5",
+   "source": "ZA49",
+   "date": "2026-12-05T16:02:00Z",
+   "image": ""
+  },
   {
    "topic": "Electricidad",
    "title": "Manuel, electricista con más de 20 años de experiencia: \"Si a tu contador le salen dos cables, te pueden multar con 400 €\"",
@@ -74,28 +98,12 @@
    "image": "https://www.pv-magazine.es/wp-content/uploads/2025/12/Axpo_grids_Switzerland-Grynau_January-2022.jpg"
   },
   {
-   "topic": "Fotovoltaica",
-   "title": "Sol-Ark lanza el inversor híbrido comercial Limitless 100K para almacenamiento de energía de gran escala",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTnhnX2dhTHAyTFc3WVYxOUQ3YWJ3Qnk2QnFXY1BaXzFaSllpb29rQ0JUQTVzSElkSFBWbng0cGxmYzZoU3hWdWdvMnJGdXpXaFdNcWNUS3pENDVBeFhsdHF5VDd2YlBNT0IyNk5EZnlHZ3JCUG5XQ0FGdzlVc0ZiLUpFcUlJSERkREZEellLbVVaRnh1WEQ2NDl0Yy1vVzI4bUtPamY1TEJURGR0MkthSmJGX0lQOXplVmt3VGZ6LUN6eUlCbmxBYnFsM2xGQ2ZncFhkRzJLeWFxVUpwMkdpT0l2cGc3dw?oc=5",
-   "source": "Notimérica",
-   "date": "2026-12-04T12:31:26Z",
-   "image": ""
-  },
-  {
    "topic": "Climatización",
    "title": "La UPV/EHU saca a licitación aerotermia con CO₂ para el agua caliente de un colegio mayor",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMWRSNEI3ejEtX0tiZngzVUpTS1pLanRoTVJlWUYwaWIzdk5qWnZTYXpLS1F5R09iX3J3S1l0enQxMmFwSElrb3o3UlBZaWlTczM4cWFjR0ZRc2FIOEp0b1I1d0J3aDNuSV9ZZS1kUUdUcGV5Q3U2aFoxdWIzU2xwVWdSNm1LX0tKcGRjZWZ6TXhFcVRpM3dnbXhFMVkyQjNyX1Z2RWJWNVYtbURKUVNuQnBaaHVHYmR3WHBzcW5nVHVMeUx6d0gwSzdjOGFrSDRnT3c?oc=5",
    "source": "eseficiencia",
    "date": "2026-12-04T11:56:25Z",
    "image": ""
-  },
-  {
-   "topic": "Fotovoltaica",
-   "title": "Meta avanza en la construcción de su campus de centros de datos de 152 MW IT en Talavera",
-   "link": "https://www.pv-magazine.es/2026/12/04/meta-avanza-en-la-construccion-de-su-campus-de-centros-de-datos-de-152-mw-it-en-talavera/",
-   "source": "pv magazine",
-   "date": "2026-12-04T11:52:32Z",
-   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/12/pexels-pachon-in-motion-426015731-30547573.jpg"
   },
   {
    "topic": "Electricidad",
@@ -122,14 +130,6 @@
    "image": ""
   },
   {
-   "topic": "Climatización",
-   "title": "ConforTech 2026: Las 10 conclusiones del debate entre ingenierías y fabricantes",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYjY5Vk5kcTZDVVZnSnBjbVhiVlJMSmVaRGFlcWpDWG9Ob3NzUG5VNEs4WXB6QXBVc3NXSUxZdlRaZFY2WnhtT1N3Q2hmZ0E5TlNxd1Y1UG9iZEg3VTNHaDh2ZEQ4cUNCUml6SnpIa1hFM05YM3BwYTZ4clJtdFpncWdxM2I1cmN2N0d6SkdXQ2czTFQ2dVBEZ1dCOEJjeFl0d0Fybi1DQm0zVUtVcnVLT1EtOTZlSXdsWEpCQXFLdEZtQjRnSHF3RVFaZmZ3ZnFsdFdWS05rRm5NLXZXWU5ESVRYcWVPWDVVaHd0ODhHc3dlWUEwTU9RWlJkWTZxTnRm0gGAAkFVX3lxTE5iNjlWTmRxNkNVVmdKcGNtWGJWUkxKZVpEYWVxakNYb05vc3NQblU0SzhZcHpBcFVzc1dJTFl2VFpkVjZaeG1PU3dDaGZnQTlOU3F3VjVQb2JkSDdVM0doOHZkRDhxQ0JSaXpKekhrWEUzTlgzcHBhNnhyUm10WmdxZ3EzYjVyY3Y3R3pKR1dDZzNMVDZ1UERnV0I4QmN4WXR3QXJuLUNCbTNVS1VydUtPUS05NmVJd2xYSkJBcUt0Rm1CNGdIcXdFUVpmZndmcWx0V1ZLTmtGbk0tdldZTkRJVFhxZU9YNVVod3Q4OEdzd2VZQTBNT1FaUmRZNnFOdGY?oc=5",
-   "source": "CdeComunicacion.es",
-   "date": "2026-12-03T12:07:33Z",
-   "image": ""
-  },
-  {
    "topic": "Electricidad",
    "title": "Javier, electricista con más de 14 años de experiencia: \"Tener un aprendiz cuesta más de 2.000 € y encima bajas producción\"",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWnM0ckdjdTd6SUV4QlZOb0xpQ3FLNDRTRDc3TjgtenZmZ3BZd3dhcXFlTUEyLU9GMk1zSGdjOE05ZHZhaHVla1F2WkpIZEdfX1Q4SlNpZWdNQnBUVGNxR2c5OWxEMFJIYllXV215aWM1azhWelh4VnRXYWhmRm45cHBEZ2s2czByLTh3NGNObFQwWUFhdTJrLVZsMGs3SEVXaGExN0Z4dWJ0dlgtS2lGZDNSR1gwOHBvVm1HRDV6UHNwVWlibmdrYmM4UUhtVldpdF9VZlYwemFsV3RjaTBfeWllcE1Ld9IB6wFBVV95cUxNcEcyeEpReU9SOXZrLVdUMmdYNldEMmh1TEhUYWRMZ0pmOUpKRmNnNTNySEF1ZUF0M2s1YnlEd05jODJPdEEta05UcjJ2bDdBRDR3S19WNUxaSy0xVHNhYVhYc1RqX0lFa3JyV0Q3SmU2N0lOaVEtVTgtNUdXaG5meEk0TzVFcnVLZFFJdnhsSzNGd21fcW40M1VOUlRJb1loYWRSc3JkdS1MRE1VeHhCUkJqblVUZE5vcF9iajZmU1hfamlUeEEzSC1nUTVxbU1mU2xsaDBaTUFMM1lfZUx4X2RRVUk1a3lsdk1R?oc=5",
@@ -138,11 +138,19 @@
    "image": ""
   },
   {
+   "topic": "Climatización",
+   "title": "Marta San Román y Arcadio Gutiérrez, Premios Extraordinarios de Energía 2026: un reconocimiento al compromiso del sector con la descarbonización",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWJKV1BDSUJjZTU5RFJScUoyRlFmREFVRy1UaDI1VjVPSklzUjN3Ylc4SXZMZjNGTGlQS0hTTWxjbjZsd0JJQjJmdHVOQ0J0ZjVSenV2MDA1V2F2TTh5LUNucnRNYkdHSUlmWmFkME5GX2ctMDVRdGNETVQ0UmVwSVZHd1k2TFBzeDFkVi1UM1REczBhUTZYb2JsV2RkdTFtM08yRjdQZW43QQ?oc=5",
+   "source": "Caloryfrio",
+   "date": "2026-12-02T15:29:25Z",
+   "image": ""
+  },
+  {
    "topic": "Electricidad",
-   "title": "Las nueve profesiones para las que las empresas de Albacete pueden contratar extranjeros con menos trabas",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVElwX1FzS1BUNndybUFZenUtZUNvNThzTUNmWkpQZGw1TVUwQmlJczZXa1Brd0xlc2ViakwwSEl6NmxyakJ5T1YzcXJBUjMtUUVSaVQteENRUXEtelp6LVRfRnBGNWY3ZjkwWTVINjVLeFgtRk0yeGZheDJBMm5QdVUzNE40dHR4Mm9nOGpBbVpub3VsWFM4a3VBLWdPa0VmOURsd25BVGpQWkkzaVpIRUN3RnpyMkJZQjU4Y2MyalhZM0F6NnZhck5rSUFvZ095c2xSVlREdGgxMWVja1ZPXzJvbDJNSHQ3?oc=5",
-   "source": "El Digital de Albacete",
-   "date": "2026-12-02T09:54:31Z",
+   "title": "Revisión del REBT: obligación del contrato de mantenimiento",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGNJdk83Qk9FM201S2pjMU82bnliT0ljRjdVVHFEN21oaXBmY3l5OTFxbG44WHhQTzdwYzZ4UmkzczBzNW1UTk1HeVhXclBFMmRNQldIbE9GYmdpdXpZQkhyWHoyV1dUNnYzV0pvNzg2d0VnSlMxRTk4ZmlqVGd2aFFTbm5adnJaLVNGdnJiV2IxVXdobW5lanpjN21XelZnUUtiT2c1ZkRCbmxiYkVqN0g5TjBuZ2xVUkRrVEJWRzJ2QnpnNDNqWXNlOUJCeWxx?oc=5",
+   "source": "CdeComunicacion.es",
+   "date": "2026-12-02T10:51:05Z",
    "image": ""
   },
   {
@@ -162,11 +170,11 @@
    "image": ""
   },
   {
-   "topic": "Electricidad",
-   "title": "Salvador, electricista: \"La nueva normativa en España va obligar a cambiar el cuadro eléctrico en las viviendas\"",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObFJRT19lZXNNMlM4SFB2d3AtZUFfSDQzbUx1VGpJeW12Vm1vX0tlc1hYN2c5eVNSVkViYlRlajZVYThrSE9XOElwMm0tcTAwTHcySWdDVzRod1A0d0daMnhHU2FxUnQ3Z2lCbVZlUVJmZms2OFhZbFlwS0RrdTd6UTYwNXZKZWhaV3hMZWx5SktvdlZUZVF3a0ZfMDZRcU8tOU5pRHFPUHJ0TGlVS2lUcDMyZ2w5UExpLUg1eVNTLXNKSTVHVERwbzhtQzEyXzTSAdQBQVVfeXFMTzVzTlZYdHpGVEZZSFpoWlNweWdxSFVyOTBSeUR4d3RqLTQ4Rm83SFo4MjBleG5GZDd1SEQ4T1d3R2ZESDFScU91aWdJdzNlRjZqSGdVZk9xWlNocmxMakZwaGVvdHlQNFIyWXRfVnd6M0JGcnFBWml3Uk91U2ZPcWFzWnNkTHNyTGI5MHRVSHZ5VnhYV0x1cHNNVDFDVmtVcGI5am1LYTJ0d3dEdFhzLS1ua0pRaklmMU1wQ1ZTYklzdHlUSG9HajRuVkp1dXdWdXBGZjg?oc=5",
-   "source": "Decoesfera",
-   "date": "2026-12-01T08:55:42Z",
+   "topic": "Climatización",
+   "title": "Mitsubishi Electric: 5 razones para pasarse a la bomba de calor este invierno",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeHNMYk9XNXRtWjhOd0U1T1NOclR0Y2piQzhZbGtBTTctOXZyQlZsb1d1X3JpaThEeElrNUY1bjNVTXhqSnB1VDBiUWt3TjA0Qk5oMU5VVVJVYXRNaExqcTJGdzFVR2xaX2JldWIyS1BCRlk5dTlEdU50M0tRZ3djWkhQNFp4VVhaZnczNDluXzFPQlhrbks1TlA2enpCeGhmOVJ2akMtWFRfaGEwbXk0dmZ5RmVQaDJmVEhrNA?oc=5",
+   "source": "Caloryfrio",
+   "date": "2026-12-01T09:23:35Z",
    "image": ""
   },
   {
@@ -211,10 +219,10 @@
   },
   {
    "topic": "Refrigeración",
-   "title": "El sector del frío industrial en Lucena consolida su liderazgo: 700 millones de euros de facturación y 4.000 empleos",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSE9kVndwZkdLZGVmbG9HOVRLYlJrcktkTFZMVmIwcWIxTFJCejJ6X1Q0NUZkcnJDb0IxQkw4WTJ0Q001Q0dqUHMyMXJDaDFRT0FydGR4Q0gyV1FuVzJianFBYUxVakZLSmJCektmRWd5OHlHcWViTmJtQ1MzcnI0NGNBeEtISi1xZWJUUm5VenEyYl9rLUo3UkpiS2o4RDRNZ01jWXNhcTNOX2owZ2Y2U3ZPeEo3RTlubXA3aVpR0gHDAUFVX3lxTE5zLWxkTGxnUWtyRzBzUWdHOVdjdjBPNk52NVZxLUdqLXpoeWdNZXU4SE1XNy1yUjRVbTNXVE9Udll6NWN0N3JsUVJSemlEU29ZWjV0M0dnU1I2Y3R1bGEyRUJXakRvY2oyX3JRUHAzRVBWUGxrdGxXZ191cGp5UnVRcUFNYk1xVDBMLUNMa2FYNjl4OFJLZlVFUERKRzhLRXJDYTRwNGgybzhQcjhoQjV3WDdhOU81WWN0OTFsNHFvbmFLRQ?oc=5",
-   "source": "ABC",
-   "date": "2026-11-27T19:28:43Z",
+   "title": "La Junta destaca el peso de la industria del frío de Lucena (Córdoba), con 4.000 empleos y 700 millones de facturación",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVllBeU4yNkUzcmZmZ3g2aVZ1eGpQR2I2QnFKNUFnTEFkUFhheXNjOWtvMFJhOHNwNm5ENjVJNjBYWm1HN2QzSEFUWHVHT2pPWjdWLVpXVDJHT1h0eUlCSk52WFpPakVyT0VvU25HZ0lVbnJmYXdPU3RweG1QdWt3dHlldXZLTndfNFRQLURXQ05lYXYyOUIzeWwxYmJIYm1NZ2R6Szl3OEV1RC1wWjRWNjlqOFA3aWpDUWkycFdvbnFlN3luMEp6eExiYUstQkg4VURCOGRpVDhabFNXVmdaN1UwZ19kbVJuWG8yS2pBd3RTZ2M?oc=5",
+   "source": "Europa Press",
+   "date": "2026-11-27T17:00:58Z",
    "image": ""
   },
   {
@@ -234,10 +242,10 @@
    "image": ""
   },
   {
-   "topic": "Climatización",
-   "title": "El Hotel Turia Badajoz apuesta por un confort más eficiente",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFZbnhLeGJ4WDJZUW5CTGhNTDd3bGFrSHE1Q0djZmtTekRncS15UktsWXlaRXN0ZnFFWFAyUjRuRWw0Ym52MlktSEpvSE16SERwcU9tV1VBN0dIcGZmaG1WSUs4VEkyM0xudlozbWFZODZuTUhPbkpLUGFaVkFONFR5QjhhVnh0c3hhWVpLdk01ZVNuaDA3R3lTaEFuOFRKSGRMeUFmcWxEeEUxOTBwLXNIZWszdw?oc=5",
-   "source": "Interempresas Media",
+   "topic": "Refrigeración",
+   "title": "El sector del frío industrial en Lucena consolida su liderazgo: 700 millones de euros de facturación y 4.000 empleos",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSE9kVndwZkdLZGVmbG9HOVRLYlJrcktkTFZMVmIwcWIxTFJCejJ6X1Q0NUZkcnJDb0IxQkw4WTJ0Q001Q0dqUHMyMXJDaDFRT0FydGR4Q0gyV1FuVzJianFBYUxVakZLSmJCektmRWd5OHlHcWViTmJtQ1MzcnI0NGNBeEtISi1xZWJUUm5VenEyYl9rLUo3UkpiS2o4RDRNZ01jWXNhcTNOX2owZ2Y2U3ZPeEo3RTlubXA3aVpR0gHDAUFVX3lxTE5zLWxkTGxnUWtyRzBzUWdHOVdjdjBPNk52NVZxLUdqLXpoeWdNZXU4SE1XNy1yUjRVbTNXVE9Udll6NWN0N3JsUVJSemlEU29ZWjV0M0dnU1I2Y3R1bGEyRUJXakRvY2oyX3JRUHAzRVBWUGxrdGxXZ191cGp5UnVRcUFNYk1xVDBMLUNMa2FYNjl4OFJLZlVFUERKRzhLRXJDYTRwNGgybzhQcjhoQjV3WDdhOU81WWN0OTFsNHFvbmFLRQ?oc=5",
+   "source": "ABC",
    "date": "2026-11-27T08:00:00Z",
    "image": ""
   },
@@ -247,14 +255,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYklUdGduOE8tOC1PQkw3X3gyaG1FLXBoWHFGb0g5ODNrVGVaNi1HeTVQVEtRQWlPX2Z6M2dMYkpjN3lCYm9HekxFNlpSQW1HeDA1N0lUcDlCRVdYUm9xRUJkREpCNjJ1elFlb0ZQN3o1dTV6VHZuZmJMdnpPSGR0SC1KRFA4cS1HRnhkbEVhRkhGSjViNW1kQlc4MjBhTjc4VVkzQng3Qmt3a3RGdURvSk92bXdkQkxlbGI5YQ?oc=5",
    "source": "Caloryfrio",
    "date": "2026-11-27T07:00:00Z",
-   "image": ""
-  },
-  {
-   "topic": "Refrigeración",
-   "title": "Ciberataques a la cadena de frío: riesgos en América Latina",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY01OQlQzQlUtU3k2UkVDQmxmQlR4YnYxNjRlNkJMYmRsdzBURVo4a1c4WUJVd2lFaHZNZWMyS0hIc0c3M0FsNm1PMEU4TnFmci02eFBHQUNzcWJjN1ppREVqcmxmT3F6aHBhcUlTTkNKVWxLTEIzLWlER3BFSkt0TFhUZ3M?oc=5",
-   "source": "The Standard CIO",
-   "date": "2026-11-26T17:57:02Z",
    "image": ""
   }
  ],
@@ -302,14 +302,14 @@
    "date": "2026-10-30T07:00:00Z"
   },
   {
-   "topic": "Electricidad",
+   "topic": "Climatización",
    "title": "La Junta de Andalucía abre el plazo de las ayudas para hacer obras en casa: hasta un 65% de subvención para cambiar ventanas, poner toldos o mejorar el aislamiento",
    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNckJ4cFJGVDlKb1FRUnd4N3VCTU5UMDVIeFF4cks0MHY3VnBuUnVjcE15eFBIWnRDR21OcXlaRGtkVE85ZTBiaUtIV3BNR3FXenJjam81WGF6WS1JQnVzZU5BUk5uY1RTZl9NXzlLcjVUcHNIUWZQdDlCaU1DZ2Q4djlVV2J0TlQ4ZWU5VlpwckE0ODluU1dfNHJmcEcyVEJsUnZBVmMwZXBaMDJkUXBlaEpMTWNFT0JWbERNQ2ZZLUlUbDltSnVmdVM4b0RKclRSeU9WRmJnT3VSSDYwT2ZSS0Q0SmJFWVpqSklyOUFudXlwYUl6SmxLTHlpT29ha2Z2Q1lwWDNWMzFJSVJoTFB4YjJxOE15ZFZxUWZuMjFuSEx3WExlSFVSLdIBrgJBVV95cUxQcW1NNWdoUGo5U1EzSFFuNFZmcUxULWNzOTIxbUtxNy1RY3Y1TFFrMzc0dVNXcFF2Ry0wclkzbENLeExsdnNEM285OTVxYUwxSXdwc2Q3R0xOX0lObW1KOTFlUnNxTzFvT29lY0x0YjF4QVhHRnZhOUR3N0NrdnRrRVhHSnRDOW1JbkZSRmdOT3c4VFhDS2Zqam1NZFgxUXZjUVRKaUxydmtVWFRmQzYxeFJWU1YySV84SGlYVUU4UFVXU0VqOEZELWg3RmE3WE1jNDlJUUY4TThINmk4NEdkcHo5TWotc3NwdDVWamNCbklIdS1xWTdFXzRVNmVSQm13WG82MGZOTXRiODZRZ21BTVk4M2k5ZWIzRUNOd0Nyak1TNTlDTmpTWEpyU2FQdw?oc=5",
    "source": "Noticias Trabajo",
    "date": "2026-10-28T07:00:00Z"
   },
   {
-   "topic": "Electricidad",
+   "topic": "Climatización",
    "title": "Ya es oficial: ayudas de 10.000 euros para reformar viviendas en Andalucía y mejorar su eficiencia energética",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVzZFWUE2RGtuVXNtekYwWGpOVFNDR1NWbWNYVlRlWmlpY3ViRVpqb2p1bmhJM1lUdnBReVJiNmtJX3VmUVJKYlFMdkhja3ZSV0Q5b3F5cHhLVnJBbFBJT19CUXFJM0l3NE5CSEUybG1XemJPbGQzbXdCeU9VUFBzUWUxRjZWekdka0tSTVY1OFV6NmVTUGMyNlNaMXMtckJPUTJOMlJjTHllSU1vUGs3VzdGMXdhVXA2VnhZT21USkdsV0NPcklTY01QQ1hhNWMxLU9qaW15WUhQOUhJd1E2MEtqdjNNSlI0Y05B0gHwAUFVX3lxTE9mb3dxREtNNGFqd2Z6dWVnS1cyaTA1OF9wV2lVNkpXWTBhUlVzcGNaV0ZwWmtmTGI4OHp2NldSUmVQQktteE1hQnlPb2hQMEF3c29BaEpudWFzRVMwUnhqc3N3enNLYnQ5NGJXQlJlNTRFblFRWGdxTVhORDlPLWtOajdoWXJxOWxmdEJyeF9HdFprRFljRTZDTC1aY2FucTdNY0JhQWJQc1I0VmlUcWpMa19Wb2pmMmN5a1FPTzlDS3llMDc1TE05RTlQdWtnNjdPYk93aFp4OG9CV0pUYWpja0EyUWt3WUxUbUpla3U5Sw?oc=5",
    "source": "El Español",
@@ -317,10 +317,10 @@
   },
   {
    "topic": "Fotovoltaica",
-   "title": "El autoconsumo fotovoltaico avanza en España entre ahorros, baterías y ayudas ajustadas",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaTZCdTJCWXNfYWl1eURRQVdZQTQ1MGhIdGlFMzlqY2xkbVhheVZjd29JVVRwU1daUHFwNmNIZjlrRVg3OXI4TVp2eW1nRVRVaTNhZnI3aHY4bjl2YmdabjdLa2hFRnlqMFhFc1hLTlFGZjB0bWUwejg3cXNtTjZ1YnE0STlqRXFDT09odVo5OUtzUy1FcjdJMTZrOG1GU194QkRKM1lnRm5RaE1JZERITnFtdENKamkzcGFESQ?oc=5",
-   "source": "Renovables Verdes",
-   "date": "2026-10-26T07:00:00Z"
+   "title": "Ayudas de eficiencia energética en Andalucía 2026-2027: requisitos, tipos y solicitud",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jdEZVNThMSVgxdTdXdVZZWG9ac1JLWEFhTFd5VWdURnJ5d091N1lTc1pkUC1sLV9naC1UNnp6cGhseWgtUm11WHFIV3FReXRoTkUyajJhUTlLN3RZQm1scWdvWl90aGdSdU5hUHREeUtmUmFVUm00?oc=5",
+   "source": "Andalucía Orienta",
+   "date": "2026-10-23T07:00:00Z"
   },
   {
    "topic": "Fotovoltaica",
@@ -337,10 +337,10 @@
    "date": "2026-10-23T07:00:00Z"
   },
   {
-   "topic": "Climatización",
-   "title": "Ayudas de eficiencia energética en Andalucía 2026-2027: requisitos, tipos y solicitud",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jdEZVNThMSVgxdTdXdVZZWG9ac1JLWEFhTFd5VWdURnJ5d091N1lTc1pkUC1sLV9naC1UNnp6cGhseWgtUm11WHFIV3FReXRoTkUyajJhUTlLN3RZQm1scWdvWl90aGdSdU5hUHREeUtmUmFVUm00?oc=5",
-   "source": "Andalucía Orienta",
+   "topic": "Electricidad",
+   "title": "La Junta cierra en 24 horas dos líneas de ayudas para instalar energía solar por agotar el presupuesto",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk0xbDE4OWdPYmthWF9BZkR4TUtjWWRoMHo0OGRHN0lONWZWMWU0SUtDc1ZpSG9LWXRjb01zdDBnZU85aElLUHBWS1E4OXdPVXo4QmpqUWdIaU5fTF9XcUQ3dHVkWFZZb3FLWGlMVk1feEJ6QUc4SjVfUV9nelJxZVo2Y3pRX04wSWpmbG5MdDc?oc=5",
+   "source": "Diario de Sevilla",
    "date": "2026-10-23T07:00:00Z"
   },
   {
@@ -358,17 +358,17 @@
    "date": "2026-10-22T07:00:00Z"
   },
   {
-   "topic": "Climatización",
-   "title": "Ya se pueden solicitar las ayudas de hasta el 65 % para reformar viviendas en Andalucía y estos son los requisitos",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX2VraEpIbjFtQURIaWd4ck5vM2RmV09LR3B3bnd4aXhVNW9yLUpwbkdYeDgtbUtob0xpV3NNX29FYVp0VzFIdFdLMGI1YkdqNGYtLVNDNWN4ZksxcW5vNjlxeS1ldVAwb29ub1BJZ29laEhhRHdFbXBHVGxfeUFqWE1zVmpYWlJuS0g0YjY3WjRDMjNqenhiSS1KOV9HT05qQ1pXQ1o0MHJveGdFQ3I4UU9nN1RHcXRjOGdGcGR5aE1Pc2p0MHd3U28wSDd5NTdESUxtSXE5RFV1d2xxS01kei1zS0w?oc=5",
-   "source": "Andalucía Informa",
-   "date": "2026-10-22T07:00:00Z"
-  },
-  {
    "topic": "Refrigeración",
    "title": "Andalucía abre el 22 de octubre las subvenciones de eficiencia energética para autónomos y empresas",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjJaT0s4Mk9pT01RbFBBLVF1alp2b1V5ZXJvNFVtbzVNNHpWNTNTNzNid1VwQjdvaUdMc0ozVTdySktlYU80cmctVWlrRDJ0c3lFQklNdTZacFczUWh5RUtBMVhaRHdqODFfeWh3a1pDbTJGay1FS1loNDN2VHh2MVdOUUtLMGtneElEc3otTQ?oc=5",
    "source": "Merca2.es",
+   "date": "2026-10-22T07:00:00Z"
+  },
+  {
+   "topic": "Electricidad",
+   "title": "Ayudas para mejorar la eficiencia energética de la vivienda en Andalucía: ¿puedo pedirlas si ya he empezado las obras?",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLURXSVRyY2hZcHJabWZhQlplZW5SVm5pRjdub21fbDhtNGZXT3I3a3R3ckpNc1FaVWIwWjF5bllvV0g2TlRpYnpSc3V1OS1CWXRzVnVWRjA4R080R1ZpeWQyYVhsX0o1VWl3YlA3YmMzQTlfWXR4bDBVZlJ4VXNsRlNDbGdYLUlMeHhrMnlwOFhpR1ZhM0pNb25VbjlkYXpaYmFDUnFlVmhndXljRGxReGNiRzBnVV90MEJKVA?oc=5",
+   "source": "Diario de Sevilla",
    "date": "2026-10-22T07:00:00Z"
   },
   {
